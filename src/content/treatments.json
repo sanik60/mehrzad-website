@@ -100,7 +100,11 @@
     }
   },
   {
-    "slug": "hair transplant",
-    "icon": "👨‍🦰"
+    "slug": "hair",
+    "icon": "👨‍🦰",
+    "title": {
+      "en": "Hair Transplant",
+      "fa": " کاشت مو"
+    }
   }
 ]
