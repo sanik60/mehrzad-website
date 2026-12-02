@@ -104,7 +104,11 @@
     "icon": "👨‍🦰",
     "title": {
       "en": "Hair Transplant",
-      "fa": " کاشت مو"
+      "fa": " کاشت مو",
+      "tr": "Sac ekimi",
+      "ar": "زراعة الشعر",
+      "ru": " пересадка волос",
+      "de": " Haartransplantation"
     }
   }
 ]
